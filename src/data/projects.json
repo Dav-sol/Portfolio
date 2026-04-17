@@ -1,0 +1,72 @@
+[
+  {
+    "id": "001",
+    "slug": "vision-lean",
+    "name": "VisionLean",
+    "category": "Artificial Intelligence",
+    "summary": "Sistema de visión artificial para analítica de tráfico y conteo vehicular en tiempo real utilizando aprendizaje profundo.",
+    "tags": ["Python", "YOLOv8", "OpenCV", "AI"],
+    "image": "https://picsum.photos/seed/vision-lean/800/450",
+    "details": {
+      "context": "Desarrollado para optimizar la movilidad urbana mediante el procesamiento de flujos de video en vivo.",
+      "technologies": [
+        {"name": "Python", "icon": "python-logo"},
+        {"name": "YOLOv8", "icon": "ai-model"},
+        {"name": "OpenCV", "icon": "opencv-icon"},
+        {"name": "Linux", "icon": "tux"}
+      ],
+      "features": [
+        "Detección y clasificación multiclase (vehículos, peatones, ciclistas).",
+        "Configuración dinámica de 'counting gates' para monitoreo direccional.",
+        "Procesamiento de video de baja latencia con optimización de frames."
+      ],
+      "challenges": [
+        "Manejo de oclusiones y solapamiento de objetos en zonas de alta congestión.",
+        "Sincronización de hilos para procesamiento en tiempo real sin pérdida de datos."
+      ],
+      "metrics": {
+        "accuracy": "95%+",
+        "impact": "Eliminación del monitoreo humano manual en auditorías de tráfico."
+      }
+    },
+    "links": {
+      "github": "https://github.com/Dav-sol",
+      "demo": "https://demo.visionlean.com"
+    }
+  },
+  {
+    "id": "002",
+    "slug": "baterias-del-caribe-ecosistema",
+    "name": "Baterías del Caribe Digital",
+    "category": "Full Stack & Marketing Tech",
+    "summary": "Reingeniería integral del ecosistema digital enfocado en la conversión de leads y escalabilidad de catálogo.",
+    "tags": ["React", "Vite", "GTM", "SEO"],
+    "image": "https://picsum.photos/seed/baterias/800/450",
+    "details": {
+      "context": "Transformación de una landing page estática en una SPA modular optimizada para Google Ads.",
+      "technologies": [
+        {"name": "React + Vite", "icon": "react-icon"},
+        {"name": "Google Tag Manager", "icon": "gtm-icon"},
+        {"name": "JavaScript ES6+", "icon": "js-icon"},
+        {"name": "Tailwind CSS", "icon": "tailwind-icon"}
+      ],
+      "features": [
+        "Arquitectura de catálogo reutilizable para múltiples marcas y servicios.",
+        "Implementación de SEO técnico avanzado y jerarquías de contenido dinámicas.",
+        "Sistema de tracking de conversiones personalizado para eventos de WhatsApp."
+      ],
+      "challenges": [
+        "Migración de arquitectura legacy a componentes modulares en React.",
+        "Resolución de errores críticos de renderizado y navegación en producción."
+      ],
+      "metrics": {
+        "performance": "Score > 90 en Lighthouse",
+        "conversion": "Seguimiento preciso de leads habilitado al 100%."
+      }
+    },
+    "links": {
+      "live": "https://bateriasdelcaribe.com.co",
+      "github": "https://github.com/Dav-sol"
+    }
+  }
+]
