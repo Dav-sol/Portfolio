@@ -96,7 +96,7 @@ function ProjectDetailsModal({ project, onClose }: { project: Project; onClose: 
                       <p className="text-sm font-bold text-accent">{value}</p>
                     </div>
                   ))}
-               </div>
+                </div>
               </div>
             </div>
 
@@ -177,7 +177,7 @@ export default function App() {
           <span className="font-mono font-bold text-lg tracking-tighter text-accent">David.dev</span>
         </div>
         <nav className="hidden md:flex gap-8">
-          {['Proyectos', 'Trayectoria', 'Stack', 'Contacto'].map((item) => (
+          {['Proyectos','Contacto'].map((item) => (
             <a 
               key={item} 
               href={`#${item.toLowerCase()}`} 
@@ -230,7 +230,7 @@ export default function App() {
             </div>
 
             <p className="text-sm leading-relaxed text-text-dim">
-              Desarrollador en formación con enfoque en desarrollo web, análisis de datos e inteligencia artificial aplicada.
+              Ingeniero en formación con enfoque en desarrollo web, análisis de datos e inteligencia artificial aplicada.
               Especializado en transformar información compleja en aplicaciones escalables.
             </p>
           </motion.div>
@@ -256,10 +256,10 @@ export default function App() {
             <div className="p-4 bg-white/5 rounded-xl border border-dashed border-border text-center space-y-2 group">
               <p className="text-xs text-text-dim group-hover:text-text-main transition-colors">¿Interesado en colaborar?</p>
               <a 
-                href="mailto:darlinex155@gmail.com" 
+                href="mailto:david.solano15@hotmail.com" 
                 className="text-sm font-semibold text-accent hover:underline flex items-center justify-center gap-2"
               >
-                david@solano.dev
+                david.solano15@hotmail.com
                 <ChevronRight className="w-3 h-3" />
               </a>
             </div>
@@ -441,7 +441,7 @@ export default function App() {
               <span className="font-mono text-[10px] text-text-dim tracking-tight">© 2026 David Solano — Built with React & AI</span>
             </div>
             <div className="flex gap-6">
-               <a href="https://github.com/Dav-sol" target="_blank" className="text-text-dim hover:text-white transition-colors">
+                <a href="https://github.com/Dav-sol" target="_blank" className="text-text-dim hover:text-white transition-colors">
                 <Github className="w-4 h-4" />
               </a>
             </div>

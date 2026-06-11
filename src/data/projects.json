@@ -6,7 +6,7 @@
     "category": "Artificial Intelligence",
     "summary": "Sistema de visión artificial para analítica de tráfico y conteo vehicular en tiempo real utilizando aprendizaje profundo.",
     "tags": ["Python", "YOLOv8", "OpenCV", "AI"],
-    "image": "https://picsum.photos/seed/vision-lean/800/450",
+    "image": "https://i.postimg.cc/x8nxKdgf/Captura-de-pantalla-2026-05-15-103553.png",
     "details": {
       "context": "Desarrollado para optimizar la movilidad urbana mediante el procesamiento de flujos de video en vivo.",
       "technologies": [
@@ -41,7 +41,7 @@
     "category": "Full Stack & Marketing Tech",
     "summary": "Reingeniería integral del ecosistema digital enfocado en la conversión de leads y escalabilidad de catálogo.",
     "tags": ["React", "Vite", "GTM", "SEO"],
-    "image": "https://picsum.photos/seed/baterias/800/450",
+    "image": "https://i.postimg.cc/Gm7WdvKz/Captura-de-pantalla-2026-06-11-095308.png",
     "details": {
       "context": "Transformación de una landing page estática en una SPA modular optimizada para Google Ads.",
       "technologies": [
